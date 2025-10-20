@@ -1,0 +1,7 @@
+D:\home\deivis_25332\OneDrive - Etec Centro Paula Souza\Documentos\Visual Studio 2022\Exemplo Dia da Semana\bin\Debug\Exemplo Dia da Semana.exe.config
+D:\home\deivis_25332\OneDrive - Etec Centro Paula Souza\Documentos\Visual Studio 2022\Exemplo Dia da Semana\bin\Debug\Exemplo Dia da Semana.exe
+D:\home\deivis_25332\OneDrive - Etec Centro Paula Souza\Documentos\Visual Studio 2022\Exemplo Dia da Semana\bin\Debug\Exemplo Dia da Semana.pdb
+D:\home\deivis_25332\OneDrive - Etec Centro Paula Souza\Documentos\Visual Studio 2022\Exemplo Dia da Semana\obj\Debug\Exemplo Dia da Semana.csproj.AssemblyReference.cache
+D:\home\deivis_25332\OneDrive - Etec Centro Paula Souza\Documentos\Visual Studio 2022\Exemplo Dia da Semana\obj\Debug\Exemplo Dia da Semana.csproj.CoreCompileInputs.cache
+D:\home\deivis_25332\OneDrive - Etec Centro Paula Souza\Documentos\Visual Studio 2022\Exemplo Dia da Semana\obj\Debug\Exemplo Dia da Semana.exe
+D:\home\deivis_25332\OneDrive - Etec Centro Paula Souza\Documentos\Visual Studio 2022\Exemplo Dia da Semana\obj\Debug\Exemplo Dia da Semana.pdb
